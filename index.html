@@ -130,11 +130,11 @@ header{position:sticky;top:0;z-index:40;background:#ffffffeb;backdrop-filter:blu
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .note{font-size:13.5px;color:var(--mute);margin-top:14px}
 .mk{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
-.mk span{font-size:14px;color:var(--ink);font-weight:500;flex:1 1 180px}
-.mk div{display:flex;gap:10px}
-.mk img{width:48px;height:48px;border-radius:12px;border:1px solid var(--line);box-shadow:var(--sh)}
-.mini{display:flex;gap:8px;margin-top:14px}
-.mini img{width:30px;height:30px;border-radius:8px;border:1px solid var(--line)}
+.mk span{font-size:15px;color:var(--ink);font-weight:600;flex:1 1 100%}
+.mk div{display:flex;flex-wrap:wrap;gap:14px}
+.mk img{width:clamp(72px,8vw,92px);height:clamp(72px,8vw,92px);border-radius:18px;border:1px solid var(--line);box-shadow:var(--sh)}
+.mini{display:flex;gap:10px;margin-top:16px}
+.mini img{width:56px;height:56px;border-radius:12px;border:1px solid var(--line)}
 .shot{position:relative}
 .shot>img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:62% 50%;border-radius:26px;border:6px solid #fff;box-shadow:0 40px 70px -30px #17121a66,0 0 0 1px var(--line)}
 .tag{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);font-size:14px;line-height:1.3;box-shadow:0 16px 30px -12px #17121a55;animation:pop .5s both}
@@ -431,7 +431,7 @@ footer{padding-bottom:110px}
     <a class="btn btn-ghost" href="#cara-kerja">Lihat cara kami bekerja</a>
    </div>
    <p class="note">*Jika hardware sedia ada serasi. Hantar gambar dahulu, kami semak keserasian sebelum anda bayar.</p>
-   <div class="mk"><span>Hardware pilihan anda, beli di mana-mana. Kami bantu setup.</span><div><img src="assets/logo-shopee.webp" width="96" height="96" alt="Shopee" loading="lazy"><img src="assets/logo-tiktok.webp" width="96" height="96" alt="TikTok Shop" loading="lazy"><img src="assets/logo-pinduoduo.webp" width="96" height="96" alt="Pinduoduo" loading="lazy"></div></div>
+   <div class="mk"><span>Hardware pilihan anda, beli di mana-mana. Kami bantu setup.</span><div><img src="assets/logo-shopee.webp" width="192" height="192" alt="Shopee" loading="lazy"><img src="assets/logo-tiktok.webp" width="192" height="192" alt="TikTok Shop" loading="lazy"><img src="assets/logo-pinduoduo.webp" width="192" height="192" alt="Pinduoduo" loading="lazy"></div></div>
   </div>
   <div class="shot">
    <img src="assets/pos-restoran.webp" srcset="assets/pos-restoran-sm.webp 720w, assets/pos-restoran.webp 1400w" sizes="(max-width:980px) 92vw, 560px" width="1400" height="787" alt="Terminal POS, skrin pelanggan dan printer resit di kaunter restoran" fetchpriority="high">
@@ -451,7 +451,7 @@ footer{padding-bottom:110px}
   </div>
   <div class="grid3">
    <article class="card rv"><svg class="ico"><use href="#i-pos"/></svg><h3>Dah beli mesin POS tapi tak tahu guna</h3><p>Mesin dah ada di kaunter, tapi software dan tetapan masih belum difahami.</p></article>
-   <article class="card rv"><svg class="ico"><use href="#i-cart"/></svg><h3>Beli hardware di Shopee, tak tahu setup</h3><p>Harga online murah, tapi pemasangan dan konfigurasi tak termasuk.</p><div class="mini"><img src="assets/logo-shopee.webp" width="96" height="96" alt="Shopee" loading="lazy"><img src="assets/logo-tiktok.webp" width="96" height="96" alt="TikTok Shop" loading="lazy"><img src="assets/logo-pinduoduo.webp" width="96" height="96" alt="Pinduoduo" loading="lazy"></div></article>
+   <article class="card rv"><svg class="ico"><use href="#i-cart"/></svg><h3>Beli hardware di Shopee, tak tahu setup</h3><p>Harga online murah, tapi pemasangan dan konfigurasi tak termasuk.</p><div class="mini"><img src="assets/logo-shopee.webp" width="192" height="192" alt="Shopee" loading="lazy"><img src="assets/logo-tiktok.webp" width="192" height="192" alt="TikTok Shop" loading="lazy"><img src="assets/logo-pinduoduo.webp" width="192" height="192" alt="Pinduoduo" loading="lazy"></div></article>
    <article class="card rv"><svg class="ico"><use href="#i-target"/></svg><h3>Sistem POS lama tak sesuai</h3><p>Terlalu kompleks atau tak ikut aliran kerja sebenar kedai anda.</p></article>
    <article class="card rv"><svg class="ico"><use href="#i-laptop"/></svg><h3>Komputer &amp; printer ada, software tiada</h3><p>Peralatan dah lengkap di kedai, cuma belum dijadikan sistem kaunter.</p></article>
    <article class="card rv"><svg class="ico"><use href="#i-wallet"/></svg><h3>Modal terhad untuk POS baharu</h3><p>Kos buka kedai dah tinggi. Satu set POS baharu bukan keutamaan sekarang.</p></article>
