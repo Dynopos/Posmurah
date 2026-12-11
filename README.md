@@ -17,3 +17,14 @@ Laman jualan (landing page) KaunterFix: servis pemasangan software POS RM450 / l
 4. Lengkapkan draf `privasi.html` dan `terma.html`.
 
 Laman statik: boleh dihoskan terus di GitHub Pages, Netlify atau mana-mana hosting.
+
+## SEO, GEO & blog
+
+- `sitemap.xml` – semua halaman (laman utama, blog, 5 artikel, privasi, terma)
+- `robots.txt` – berkuat kuasa apabila laman dipindah ke domain sendiri (di GitHub Pages subfolder, crawler hanya baca robots.txt di akar domain)
+- `llms.txt` – ringkasan fakta KaunterFix untuk enjin carian AI (ChatGPT, Perplexity, Gemini, Copilot)
+- `blog/` – hub blog, 5 artikel bertema "POS system murah", `feed.xml` (RSS)
+- `84e1bab4754b4d74af4f021da6403e68.txt` – kunci IndexNow (Bing, Yandex dll.). Jangan padam.
+- Tag pengesahan Bing (`msvalidate.01`) dan Google (`google-site-verification`): tampal dalam `<head>` index.html di tempat yang ditanda.
+
+URL asas sekarang: `https://dynopos.github.io/Posmurah/`. Jika guna domain sendiri, tukar URL ini dalam semua fail HTML, `sitemap.xml`, `robots.txt`, `llms.txt` dan `blog/feed.xml`.

@@ -1,0 +1,6 @@
+# Nota: di GitHub Pages (dynopos.github.io/Posmurah/) enjin carian hanya membaca robots.txt di akar domain.
+# Fail ini akan berkuat kuasa apabila laman dipindahkan ke domain sendiri.
+User-agent: *
+Allow: /
+
+Sitemap: https://dynopos.github.io/Posmurah/sitemap.xml

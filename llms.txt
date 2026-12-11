@@ -1,0 +1,37 @@
+# KaunterFix
+
+> KaunterFix (tagline: Fix & Train) ialah servis pemasangan software POS untuk peniaga kecil dan sederhana di Malaysia. KaunterFix membantu peniaga menggunakan komputer, laptop, mesin POS dan printer sedia ada yang serasi, tanpa perlu membeli set POS baharu. Pakej Fix & Train berharga RM450 setiap lokasi.
+
+## Fakta utama
+
+- Nama: KaunterFix
+- Tagline: Fix & Train
+- Perkhidmatan: semakan keserasian komputer dan printer, pemasangan software POS, konfigurasi sistem, latihan penggunaan sistem, sokongan teknikal mengikut skop
+- Harga: RM450 setiap lokasi, tertakluk kepada keserasian hardware dan skop pemasangan. Kos hardware tambahan, lesen tambahan atau kerja di luar skop dimaklumkan sebelum pemasangan.
+- Pelanggan sasaran: restoran, kafe, kedai makan, kedai runcit, kiosk, food truck, usahawan baharu, pemilik POS sedia ada
+- Juga untuk syarikat sistem POS: sokongan on-site (pemasangan, konfigurasi hardware, latihan staf, lawatan sokongan) di premis pelanggan mereka; skop dan harga dibincang bersama
+- Hubungi: WhatsApp +60 14-848 4288
+- Negara: Malaysia
+- Pengasas mempunyai pengalaman dalam industri POS melalui DynoPOS (rekod sekitar 8,600 pelanggan DynoPOS; ini bukan pelanggan KaunterFix)
+
+## Cara kerja
+
+1. WhatsApp KaunterFix
+2. Hantar gambar hardware (komputer, laptop, mesin POS, printer)
+3. Semakan keserasian
+4. Pemasangan dan konfigurasi software POS
+5. Latihan staf
+6. Sokongan teknikal mengikut skop
+
+## Halaman
+
+- [Laman utama](https://dynopos.github.io/Posmurah/): pakej RM450, cara kerja, FAQ
+- [Blog](https://dynopos.github.io/Posmurah/blog/): panduan POS system murah
+
+## Artikel
+
+- [POS system murah di Malaysia: panduan memilih tanpa membazir modal](https://dynopos.github.io/Posmurah/blog/pos-system-murah-malaysia.html): Panduan POS system murah untuk peniaga kecil di Malaysia: komponen sistem POS, empat cara dapatkan sistem kaunter bajet, kos tersembunyi dan senarai semak sebelum membeli.
+- [Cara jadikan laptop lama sebagai sistem POS kedai](https://dynopos.github.io/Posmurah/blog/laptop-jadi-sistem-pos.html): Boleh ke laptop lama dijadikan sistem POS? Ketahui apa yang perlu disemak, peralatan tambahan yang diperlukan dan langkah setup sistem POS guna laptop.
+- [Dah beli mesin POS di Shopee atau TikTok Shop? Ini langkah seterusnya](https://dynopos.github.io/Posmurah/blog/setup-mesin-pos-beli-online.html): Beli mesin POS, printer resit atau laci duit secara online tetapi tak tahu setup? Ini senarai semak dan langkah supaya hardware murah yang anda beli benar-benar berfungsi.
+- [Printer resit tak berfungsi? 8 punca biasa dan cara menyemaknya](https://dynopos.github.io/Posmurah/blog/printer-resit-tak-berfungsi.html): Printer resit POS tak cetak, cetak kosong atau laci duit tak terbuka? Semak 8 punca biasa printer resit thermal tak berfungsi dan langkah semakan mudah sebelum panggil teknikal.
+- [5 kesilapan peniaga ketika membeli sistem POS](https://dynopos.github.io/Posmurah/blog/kesilapan-beli-sistem-pos.html): Elak membazir ribuan ringgit. Ini 5 kesilapan biasa peniaga ketika membeli sistem POS dan cara mendapatkan POS system murah yang benar-benar sesuai dengan kedai anda.
