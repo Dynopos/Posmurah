@@ -28,3 +28,11 @@ Laman statik: boleh dihoskan terus di GitHub Pages, Netlify atau mana-mana hosti
 - Tag pengesahan Bing (`msvalidate.01`) dan Google (`google-site-verification`): tampal dalam `<head>` index.html di tempat yang ditanda.
 
 URL asas sekarang: `https://dynopos.github.io/Posmurah/`. Jika guna domain sendiri, tukar URL ini dalam semua fail HTML, `sitemap.xml`, `robots.txt`, `llms.txt` dan `blog/feed.xml`.
+
+## Promo 20 pelanggan pertama
+
+Harga promo RM450 / lokasi untuk 20 pelanggan pertama; harga asal RM650 / lokasi.
+
+- Kemas kini baki slot dalam `assets/promo.js`: tukar `SLOT_BAKI:20` mengikut tempahan sebenar (19, 18 ...). Laman utama dan blog guna nilai ini.
+- Bila `SLOT_BAKI:0`, semua harga yang dipaparkan bertukar ke RM650, teks promo dan banner RM450 disembunyikan, dan mesej WhatsApp guna RM650.
+- Selepas promo tamat, kemas kini juga secara manual: `<title>`, meta description, og:description, JSON-LD (Offer dan FAQ) dalam `index.html`, `llms.txt`, teks artikel blog, dan imej `assets/og-kaunterfix.jpg` (banner tertulis RM450).

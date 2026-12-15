@@ -96,3 +96,10 @@ footer a:hover{color:var(--blue)}
 .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#ffffffee;border-top:1px solid var(--line)}
 .mbar .btn{flex:1;background:#25d366;color:#05230f;box-shadow:none}
 }
+/* promo 20 pelanggan pertama */
+.promo-off .promo-only,.promo-on .asal-only{display:none!important}
+.ptag{display:inline-flex;padding:5px 10px;border-radius:999px;background:linear-gradient(180deg,#f0333f 0%,#b8101d 100%);color:#fff;font:800 11px/1 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.was{font:800 .5em Montserrat,sans-serif;color:var(--mute);text-decoration:line-through;text-decoration-color:#e11d2e;text-decoration-thickness:2px;margin-right:.3em;vertical-align:.35em;letter-spacing:0}
+.slot{display:grid;gap:6px;margin:10px 0 4px;font-size:13px;color:var(--ink)}
+.slot .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.slot b{color:#e11d2e}
+.kf-bar{height:7px;border-radius:99px;background:#e11d2e1f;overflow:hidden}.kf-bar i{display:block;height:100%;width:100%;background:linear-gradient(180deg,#f0333f,#b8101d)}
