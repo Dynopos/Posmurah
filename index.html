@@ -196,6 +196,9 @@ header{position:sticky;top:0;z-index:40;background:#ffffffeb;backdrop-filter:blu
 .pack{background:radial-gradient(60% 80% at 15% 30%,#1557e6 0%,#0a1f5c 55%,#040c2b 100%)}
 .pack .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
 .pack h2{color:#fff}
+.pbanner-w{max-width:var(--max);margin:0 auto clamp(40px,5vw,64px);padding-inline:max(5vw,16px)}
+.pbanner{margin:0;padding:6px;border-radius:24px;background:linear-gradient(160deg,#ffffff 0%,#cfd6e4 35%,#8e9bb5 60%,#eef2f8 100%);box-shadow:0 30px 60px -24px #000c,0 0 0 1px #ffffff22}
+.pbanner img{display:block;width:100%;height:auto;border-radius:18px}
 .receipt{position:relative;max-width:420px;width:100%;justify-self:center;background:#fbfaf7;color:#101a33;font:14px/1.55 "IBM Plex Mono",ui-monospace,Menlo,monospace;padding:30px 26px 34px;filter:drop-shadow(0 30px 40px #00000080);transform:rotate(-1.5deg);--z:radial-gradient(circle at 8px 0,#0000 7px,#fbfaf7 7.5px)}
 .receipt:before,.receipt:after{content:"";position:absolute;left:0;right:0;height:14px;background:var(--z);background-size:16px 14px}
 .receipt:before{top:-13px;transform:scaleY(-1)}
@@ -575,6 +578,11 @@ footer{padding-bottom:110px}
 
 <!-- 4 PACKAGE · CTA 4 -->
 <section class="band pack" id="pakej">
+ <div class="pbanner-w">
+  <figure class="pbanner rv">
+   <img src="assets/banner-kaunterfix.webp" srcset="assets/banner-kaunterfix-sm.webp 640w, assets/banner-kaunterfix.webp 1200w, assets/banner-kaunterfix-lg.webp 1672w" sizes="(max-width:1240px) 92vw, 1104px" width="1672" height="941" loading="lazy" alt="KaunterFix Fix &amp; Train: POS bermasalah? Kami bantu fix dan train. Pemasangan software POS, semakan keserasian peralatan, training penggunaan sistem dan sokongan teknikal. Hanya RM450 satu lokasi.">
+  </figure>
+ </div>
  <div class="wrap">
   <div class="receipt rv" aria-label="Ringkasan pakej Fix and Train, RM450 setiap lokasi">
    <div class="rc"><img src="assets/kaunterfix-logo-ktx.webp" width="190" height="38" alt="" loading="lazy"><small>FIX &amp; TRAIN PACKAGE</small><small>Servis POS untuk peniaga Malaysia</small></div>
@@ -882,8 +890,9 @@ footer{padding-bottom:110px}
     </ul>
     <h4 style="margin-top:18px">Media sosial</h4>
     <ul>
-     <!-- KEMASKINI: gantikan dengan pautan sebenar, contoh <li><a href="https://www.facebook.com/kaunterfix">Facebook</a></li> -->
-     <li>Facebook &amp; TikTok: pautan akan dikemas kini</li>
+     <li><a href="https://www.facebook.com/share/1EJeyURt9V/" target="_blank" rel="noopener">Facebook KaunterFix</a></li>
+     <!-- KEMASKINI: tambah TikTok, contoh <li><a href="https://www.tiktok.com/@kaunterfix">TikTok</a></li> -->
+     <li>TikTok: pautan akan dikemas kini</li>
     </ul>
    </div>
   </div>
