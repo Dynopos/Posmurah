@@ -36,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/pos-restoran.webp">
+<link rel="preload" as="image" href="assets/hero-pc-kaunter.webp" imagesrcset="assets/hero-pc-kaunter-sm.webp 720w, assets/hero-pc-kaunter.webp 1400w" imagesizes="(max-width:980px) 92vw, 560px">
 
 <!-- ANALYTICS: tampal kod Google Analytics 4 (gtag.js) di sini. Contoh:
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
@@ -152,7 +152,8 @@ header{position:sticky;top:0;z-index:40;background:#ffffffeb;backdrop-filter:blu
 .mini{display:flex;gap:10px;margin-top:16px}
 .mini img{width:56px;height:56px;border-radius:12px;border:1px solid var(--line)}
 .shot{position:relative}
-.shot>img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:62% 50%;border-radius:26px;border:6px solid #fff;box-shadow:0 40px 70px -30px #0b163366,0 0 0 1px var(--line)}
+@media (min-width:981px){.hero .shot{align-self:start;margin-top:clamp(40px,6vw,84px)}}
+.shot>img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:50% 60%;border-radius:26px;border:6px solid #fff;box-shadow:0 40px 70px -30px #0b163366,0 0 0 1px var(--line)}
 .tag{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);font-size:14px;line-height:1.3;box-shadow:0 16px 30px -12px #0b163355;animation:pop .5s both}
 .tag b{display:block;color:var(--ink);font-weight:600}
 .tag small{color:var(--mute);font-size:13px}
@@ -163,6 +164,9 @@ header{position:sticky;top:0;z-index:40;background:#ffffffeb;backdrop-filter:blu
 .t1{left:-22px;top:9%;animation-delay:.3s}
 .t2{right:-16px;top:46%;animation-delay:.7s}
 .t3{left:7%;bottom:-20px;animation-delay:1.1s}
+.clip{position:absolute;right:-18px;bottom:-34px;width:42%;margin:0;padding:5px;border-radius:18px;background:linear-gradient(160deg,#fff,#cfd6e4 45%,#eef2f8);box-shadow:0 24px 40px -16px #0b163388;animation:pop .5s 1.3s both}
+.clip video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:13px;background:#0b1633}
+.clip figcaption{position:absolute;left:12px;bottom:12px;padding:4px 8px;border-radius:8px;background:#0b1633cc;color:#fff;font:600 11.5px/1.2 Inter,sans-serif}
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
 
 /* cards */
@@ -426,14 +430,14 @@ footer .logo img{height:38px;margin-bottom:12px}
 .grid3,.why,.inc,.row2{grid-template-columns:minmax(0,1fr)}
 .why div,.why div:nth-child(2n){padding:20px 0;border-left:0}
 .who div{flex-direction:column;align-items:flex-start;gap:10px;font-size:15px}
-.t1{left:8px;top:10px}.t2{right:8px;top:auto;bottom:64px}.t3{left:8px;bottom:-18px}
+.t1{left:8px;top:10px}.t2{display:none}.t3{left:8px;bottom:-18px}.clip{right:6px;bottom:-26px;width:44%;padding:4px;border-radius:14px}.clip video{border-radius:10px}.clip figcaption{display:none}
 .tag{padding:8px 10px;font-size:13px}.tag small{display:none}
 .hero .wrap{gap:0;padding-block:22px 40px}
 .copy{display:contents}
 .hero .kicker{order:1;display:flex;justify-content:center;width:fit-content;margin:0 auto 14px;padding:5px 12px;font-size:12.5px}
 .hero h1{order:2;text-align:center;font-size:30px;line-height:1.1}
 .shot{order:3;margin:22px 4px 26px}
-.shot>img{aspect-ratio:4/3.4;border-width:4px;border-radius:22px}
+.shot>img{aspect-ratio:4/3;border-width:4px;border-radius:22px;object-position:50% 50%}
 .badge{width:92px;height:92px;font-size:23px;right:-4px;top:-16px}
 .badge small{font-size:10.5px}
 .hero .lead{order:4;text-align:center;margin:8px 0 16px;font-size:16px}
@@ -546,7 +550,8 @@ footer{padding-bottom:110px}
   </div>
   <div class="shot">
    <div class="badge" aria-hidden="true"><em class="promo-only">PROMO</em><span>RM<span class="kf-h">450</span></span><small>/ LOKASI</small></div>
-   <img src="assets/pos-restoran.webp" srcset="assets/pos-restoran-sm.webp 720w, assets/pos-restoran.webp 1400w" sizes="(max-width:980px) 92vw, 560px" width="1400" height="787" alt="Terminal POS, skrin pelanggan dan printer resit di kaunter restoran" fetchpriority="high">
+   <img src="assets/hero-pc-kaunter.webp" srcset="assets/hero-pc-kaunter-sm.webp 720w, assets/hero-pc-kaunter.webp 1400w" sizes="(max-width:980px) 92vw, 560px" width="1400" height="1048" alt="Komputer desktop biasa, printer resit, papan kekunci dan tetikus di kaunter dengan software POS dibuka" fetchpriority="high">
+   <figure class="clip"><video autoplay muted loop playsinline preload="metadata" poster="assets/hero-runcit-poster.webp" width="640" height="480" aria-label="Klip kaunter kedai runcit dengan terminal POS, printer resit dan pengimbas barcode"><source src="assets/hero-runcit.mp4" type="video/mp4"></video><figcaption>Kedai runcit · scanner &amp; printer</figcaption></figure>
    <div class="tag t1"><i><svg class="ico"><use href="#i-check"/></svg></i><div><b>Komputer sedia ada</b><small>Disemak keserasian</small></div></div>
    <div class="tag t2"><i><svg class="ico"><use href="#i-check"/></svg></i><div><b>Printer resit</b><small>Dikonfigurasikan</small></div></div>
    <div class="tag t3"><i><svg class="ico"><use href="#i-check"/></svg></i><div><b>Staf dilatih</b><small>Faham guna sistem</small></div></div>
@@ -949,6 +954,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 }
+document.querySelectorAll('.clip video').forEach(v=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}});
 const PHONE='60148484288';
 const KF=window.KF||{aktif:true,fix:t=>t};
 const DEFAULT_MSG=KF.aktif?'Hi KaunterFix, saya berminat dengan promo RM450 untuk 20 pelanggan pertama. Saya sudah mempunyai komputer atau mesin POS dan ingin membuat semakan keserasian hardware.':KF.fix('Hi KaunterFix, saya berminat dengan pakej RM450. Saya sudah mempunyai komputer atau mesin POS dan ingin membuat semakan keserasian hardware.');
