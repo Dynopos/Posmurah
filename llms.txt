@@ -25,13 +25,13 @@
 
 ## Halaman
 
-- [Laman utama](https://dynopos.github.io/Posmurah/): pakej RM450, cara kerja, FAQ
-- [Blog](https://dynopos.github.io/Posmurah/blog/): panduan POS system murah
+- [Laman utama](https://posmurah.my/): pakej RM450, cara kerja, FAQ
+- [Blog](https://posmurah.my/blog/): panduan POS system murah
 
 ## Artikel
 
-- [POS system murah di Malaysia: panduan memilih tanpa membazir modal](https://dynopos.github.io/Posmurah/blog/pos-system-murah-malaysia.html): Panduan POS system murah untuk peniaga kecil di Malaysia: komponen sistem POS, empat cara dapatkan sistem kaunter bajet, kos tersembunyi dan senarai semak sebelum membeli.
-- [Cara jadikan laptop lama sebagai sistem POS kedai](https://dynopos.github.io/Posmurah/blog/laptop-jadi-sistem-pos.html): Boleh ke laptop lama dijadikan sistem POS? Ketahui apa yang perlu disemak, peralatan tambahan yang diperlukan dan langkah setup sistem POS guna laptop.
-- [Dah beli mesin POS di Shopee atau TikTok Shop? Ini langkah seterusnya](https://dynopos.github.io/Posmurah/blog/setup-mesin-pos-beli-online.html): Beli mesin POS, printer resit atau laci duit secara online tetapi tak tahu setup? Ini senarai semak dan langkah supaya hardware murah yang anda beli benar-benar berfungsi.
-- [Printer resit tak berfungsi? 8 punca biasa dan cara menyemaknya](https://dynopos.github.io/Posmurah/blog/printer-resit-tak-berfungsi.html): Printer resit POS tak cetak, cetak kosong atau laci duit tak terbuka? Semak 8 punca biasa printer resit thermal tak berfungsi dan langkah semakan mudah sebelum panggil teknikal.
-- [5 kesilapan peniaga ketika membeli sistem POS](https://dynopos.github.io/Posmurah/blog/kesilapan-beli-sistem-pos.html): Elak membazir ribuan ringgit. Ini 5 kesilapan biasa peniaga ketika membeli sistem POS dan cara mendapatkan POS system murah yang benar-benar sesuai dengan kedai anda.
+- [POS system murah di Malaysia: panduan memilih tanpa membazir modal](https://posmurah.my/blog/pos-system-murah-malaysia.html): Panduan POS system murah untuk peniaga kecil di Malaysia: komponen sistem POS, empat cara dapatkan sistem kaunter bajet, kos tersembunyi dan senarai semak sebelum membeli.
+- [Cara jadikan laptop lama sebagai sistem POS kedai](https://posmurah.my/blog/laptop-jadi-sistem-pos.html): Boleh ke laptop lama dijadikan sistem POS? Ketahui apa yang perlu disemak, peralatan tambahan yang diperlukan dan langkah setup sistem POS guna laptop.
+- [Dah beli mesin POS di Shopee atau TikTok Shop? Ini langkah seterusnya](https://posmurah.my/blog/setup-mesin-pos-beli-online.html): Beli mesin POS, printer resit atau laci duit secara online tetapi tak tahu setup? Ini senarai semak dan langkah supaya hardware murah yang anda beli benar-benar berfungsi.
+- [Printer resit tak berfungsi? 8 punca biasa dan cara menyemaknya](https://posmurah.my/blog/printer-resit-tak-berfungsi.html): Printer resit POS tak cetak, cetak kosong atau laci duit tak terbuka? Semak 8 punca biasa printer resit thermal tak berfungsi dan langkah semakan mudah sebelum panggil teknikal.
+- [5 kesilapan peniaga ketika membeli sistem POS](https://posmurah.my/blog/kesilapan-beli-sistem-pos.html): Elak membazir ribuan ringgit. Ini 5 kesilapan biasa peniaga ketika membeli sistem POS dan cara mendapatkan POS system murah yang benar-benar sesuai dengan kedai anda.

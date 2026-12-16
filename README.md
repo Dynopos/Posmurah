@@ -27,7 +27,7 @@ Laman statik: boleh dihoskan terus di GitHub Pages, Netlify atau mana-mana hosti
 - `84e1bab4754b4d74af4f021da6403e68.txt` – kunci IndexNow (Bing, Yandex dll.). Jangan padam.
 - Tag pengesahan Bing (`msvalidate.01`) dan Google (`google-site-verification`): tampal dalam `<head>` index.html di tempat yang ditanda.
 
-URL asas sekarang: `https://dynopos.github.io/Posmurah/`. Jika guna domain sendiri, tukar URL ini dalam semua fail HTML, `sitemap.xml`, `robots.txt`, `llms.txt` dan `blog/feed.xml`.
+URL asas sekarang: `https://posmurah.my/`. Jika guna domain sendiri, tukar URL ini dalam semua fail HTML, `sitemap.xml`, `robots.txt`, `llms.txt` dan `blog/feed.xml`.
 
 ## Promo 20 pelanggan pertama
 
